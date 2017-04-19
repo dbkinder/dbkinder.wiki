@@ -1,2 +1,2 @@
-[zephyrproject.org](https://zephyrproject.org)
+[zephyrproject.org](https://zephyrproject.org)   
 another sidebar line
